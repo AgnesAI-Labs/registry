@@ -1,0 +1,45 @@
+{
+  "name": "@agh-plugin-hub/registry",
+  "version": "0.5.0",
+  "description": "Deterministic plugin version resolution and profile bundle planning for AGH agents: semver selectors, dist-tags, yanked exclusion, bundle ordering and entry id conflict checks.",
+  "type": "module",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "agh-plugin",
+    "registry",
+    "semver",
+    "profile",
+    "resolver"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "provides": [
+      "tool",
+      "skills"
+    ],
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools",
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "Plugin Hub Registry",
+          "summary": "本地确定性版本解析与 Profile 编排：semver 选择器、dist-tag、撤回版本排除、bundle 排序与入口 id 冲突检测。",
+          "description": "把源包的注册表解析库映射到 AGH 的 tools 与 skills 面：五个只读工具完成版本解析、bundle 拓扑排序、已确认顺序校验、Profile 解析与入口 id 冲突检测，全部为本地纯计算，不发网络请求。"
+        }
+      }
+    ]
+  }
+}
