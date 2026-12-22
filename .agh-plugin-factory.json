@@ -1,0 +1,8 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "phase": "initializing",
+  "packageName": "@agh-plugin-hub/registry",
+  "canonicalId": "npm:@dsh-plugin-hub/registry@0.5.0",
+  "sourceDigest": "sha256:9c538829cafd8a816ceee0b8ba081d8d4a46164854d66dd788164e7e3cb4268e",
+  "candidateDigest": "sha256:6015e3cbe4a40c925bf5af09613aed39c3d0e5cfe951c6739d456412aaef790a"
+}
